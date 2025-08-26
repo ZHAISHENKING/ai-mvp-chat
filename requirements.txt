@@ -1,0 +1,18 @@
+# LangChain核心库
+langchain>=0.1.0
+langchain-community>=0.0.10
+
+# 通义千问模型支持
+dashscope>=1.17.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 输入输出美化
+rich>=13.7.0
+
+# HTTP请求库（dashscope依赖）
+requests>=2.31.0
+
+# 类型检查支持
+typing-extensions>=4.9.0
